@@ -40,7 +40,7 @@ C- Não plosiva
 
 ### -V, V e V-
 
-<img src="https://i.imgur.com/VJRmFUr.png" alt="-V" width="800"/>
+![-V](https://i.imgur.com/VJRmFUr.png)
 <br/>-V
 <br/>
 <br/>
