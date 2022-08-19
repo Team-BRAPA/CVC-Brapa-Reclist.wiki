@@ -42,27 +42,21 @@ C- Não plosiva
 
 ![-V](https://i.imgur.com/VJRmFUr.png)
 <br/>-V
-<br/>
-<br/>
-<img src="https://i.imgur.com/BPNrXH3.png" alt="V" width="800"/>
+
+![V](https://i.imgur.com/BPNrXH3.png)
 <br/>V
-<br/>
-<br/>
-<img src="https://i.imgur.com/TXPSCkJ.png" alt="V-" width="800"/>
+
+![V-](https://i.imgur.com/TXPSCkJ.png)
 <br/>V-
-<br/>
-<br/>
-<img src="https://i.imgur.com/7m2GrqZ.png" alt="-Vn" width="800"/>
+
+![-Vn](https://i.imgur.com/7m2GrqZ.png)
 <br/>-V Nasal ditonga
-<br/>
-<br/>
-<img src="https://i.imgur.com/Iy7gN5a.png" alt="Vn" width="800"/>
+
+![Vn](https://i.imgur.com/Iy7gN5a.png)
 <br/>V Nasal ditonga
-<br/>
-<br/>
-<img src="https://i.imgur.com/KC38pQ0.png" alt="Vn-" width="800"/>
+
+![Vn-](https://i.imgur.com/KC38pQ0.png)
 <br/>V- Nasal ditonga
-<br/>
 
 ---
 
@@ -106,10 +100,8 @@ VC Nasal ditonga
 ### A rótica rh
 Pela rótica `rh` ser uma vogal somente encontrada em finais de frases ou seguido de uma consoante, ele segue uma configuração diferente das outras vistas acima
 
-<br/>
-<img src="https://i.imgur.com/abrNYez.png" alt="Vrh" width="800"/>
+![V rh](https://i.imgur.com/abrNYez.png)
 <br/>V rh
-<br/>
-<br/>
-<img src="https://i.imgur.com/wqhtQ23.png" alt="Vrh-" width="800"/>
+
+![V rh-](https://i.imgur.com/wqhtQ23.png)
 <br/>V rh-
