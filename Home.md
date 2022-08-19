@@ -36,25 +36,35 @@ C- Plosiva
 (Imagem)
 C- Não plosiva
 
+---
+
 ### -V, V e V-
 
-(Imagem)
--V
+<img src="https://i.imgur.com/VJRmFUr.png" alt="-V" width="800"/>
+<br/>-V
+<br/>
+<br/>
+<img src="https://i.imgur.com/BPNrXH3.png" alt="V" width="800"/>
+<br/>V
+<br/>
+<br/>
+<img src="https://i.imgur.com/TXPSCkJ.png" alt="V-" width="800"/>
+<br/>V-
+<br/>
+<br/>
+<img src="https://i.imgur.com/7m2GrqZ.png" alt="-Vn" width="800"/>
+<br/>-V Nasal ditonga
+<br/>
+<br/>
+<img src="https://i.imgur.com/Iy7gN5a.png" alt="Vn" width="800"/>
+<br/>V Nasal ditonga
+<br/>
+<br/>
+<img src="https://i.imgur.com/KC38pQ0.png" alt="Vn-" width="800"/>
+<br/>V- Nasal ditonga
+<br/>
 
-(Imagem)
-V
-
-(Imagem)
-V-
-
-(Imagem)
--V Nasal ditonga
-
-(Imagem)
-V Nasal ditonga
-
-(Imagem)
-V- Nasal ditonga
+---
 
 ### -CV e CV
 
@@ -73,6 +83,8 @@ CV Não plosiva
 (Imagem)
 CV Nasal ditonga
 
+---
+
 ### VC- e VC
 (Imagem)
 VC- Plosiva
@@ -89,11 +101,15 @@ VC não plosiva
 (Imagem)
 VC Nasal ditonga
 
-## A rótica rh
+---
+
+### A rótica rh
 Pela rótica `rh` ser uma vogal somente encontrada em finais de frases ou seguido de uma consoante, ele segue uma configuração diferente das outras vistas acima
 
-(Imagem)
-V rh
-
-(Imagem)
-V rh-
+<br/>
+<img src="https://i.imgur.com/abrNYez.png" alt="Vrh" width="800"/>
+<br/>V rh
+<br/>
+<br/>
+<img src="https://i.imgur.com/wqhtQ23.png" alt="Vrh-" width="800"/>
+<br/>V rh-
