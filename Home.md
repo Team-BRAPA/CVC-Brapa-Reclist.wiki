@@ -25,16 +25,18 @@ Os sons nasais `an, en, in, on, un` são considerados ditongos. Para **CV** a á
 ## Imagens
 
 ### -C e C-
--C Plosiva
 
-(Imagem)
-C- Plosiva
+![-C Plosiva](https://i.imgur.com/qjjGsbT.png)
+<br/>-C Plosiva
 
-(Imagem)
--C Não plosiva
+![C- Plosiva](https://i.imgur.com/B6oQpgf.png)
+<br/>C- Plosiva
 
-(Imagem)
-C- Não plosiva
+![-C Não Plosiva](https://i.imgur.com/sgAzzyd.png)
+<br/>-C Não Plosiva
+
+![C- Não Plosiva](https://i.imgur.com/MelX3af.png)
+<br/>C- Não Plosiva
 
 ---
 
@@ -49,51 +51,52 @@ C- Não plosiva
 ![V-](https://i.imgur.com/TXPSCkJ.png)
 <br/>V-
 
-![-Vn](https://i.imgur.com/7m2GrqZ.png)
+![-V Nasal ditonga](https://i.imgur.com/7m2GrqZ.png)
 <br/>-V Nasal ditonga
 
-![Vn](https://i.imgur.com/Iy7gN5a.png)
+![V Nasal ditonga](https://i.imgur.com/Iy7gN5a.png)
 <br/>V Nasal ditonga
 
-![Vn-](https://i.imgur.com/KC38pQ0.png)
-<br/>V- Nasal ditonga
+![V- Nasal Ditonga](https://i.imgur.com/KC38pQ0.png)
+<br/>V- Nasal Ditonga
 
 ---
 
 ### -CV e CV
 
-(Imagem)
--CV Plosiva
+![-CV Plosiva](https://i.imgur.com/sJ3RGVE.png)
+<br/>-CV Plosiva
 
-(Imagem)
-CV Plosiva
+![CV Plosiva](https://i.imgur.com/hkCsqpr.png)
+<br/>CV Plosiva
 
-(Imagem)
--CV Não plosiva
+![-CV Não Plosiva](https://i.imgur.com/k9G6rDa.png)
+<br/>-CV Não Plosiva
 
-(Imagem)
-CV Não plosiva
+![CV Não Plosiva](https://i.imgur.com/xlfTlO1.png)
+<br/>CV Não Plosiva
 
-(Imagem)
-CV Nasal ditonga
+![CV Nasal Ditonga](https://i.imgur.com/1GVtKX9.png)
+<br/>CV Nasal Ditonga
 
 ---
 
 ### VC- e VC
-(Imagem)
-VC- Plosiva
 
-(Imagem)
-VC Plosiva
+![VC- Plosiva](https://i.imgur.com/LEtESH1.png)
+<br/>VC- Plosiva
 
-(Imagem)
-VC- Não plosiva
+![VC Plosiva](https://i.imgur.com/tHBcZXu.png)
+<br/>VC Plosiva
 
-(Imagem)
-VC não plosiva
+![VC- Não Plosiva](https://i.imgur.com/u4pRyjI.png)
+<br/>VC- Não Plosiva
 
-(Imagem)
-VC Nasal ditonga
+![VC Não Plosiva](https://i.imgur.com/7xPjesX.png)
+<br/>VC Não Plosiva
+
+![VC Nasal Ditonga](https://i.imgur.com/m26wPNT.png)
+<br/>VC Nasal Ditonga
 
 ---
 
